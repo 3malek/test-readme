@@ -1,1 +1,1 @@
-Dashboard for currency exchange rates, 3malek.github.io.
+Dashboard for currency exchange rates, https://3malek.github.io/.
